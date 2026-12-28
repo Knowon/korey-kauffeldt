@@ -1,0 +1,37 @@
+:root{color-scheme:light;--navy:#14304a;--text:#26333f;--soft:#4a5966;--line:#ccd5dc;--shade:#eef2f5}
+*{box-sizing:border-box;margin:0;min-width:0}
+body{font:16px/1.55 "Segoe UI",-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--text);background:#fff;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.wrap{max-width:1040px;margin:auto;padding:0 28px}
+header{background:var(--navy);color:#fff;padding:52px 0 44px}
+h1{font-size:38px;font-weight:600;line-height:1.15;margin-bottom:6px}
+.lead{font-size:19px;line-height:1.4}
+.now{margin-top:16px;font-size:15px;color:#d5dfe7}
+section{padding:42px 0}
+h2{font-size:23px;font-weight:600;line-height:1.25;color:var(--navy)}
+h3,dt{font-size:16.5px;font-weight:600;line-height:1.35;margin-bottom:4px;color:var(--navy)}
+.shade{background:var(--shade)}
+.under{color:var(--soft);margin-top:4px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:26px 44px;margin-top:20px}
+dl{display:grid;grid-template-columns:repeat(3,1fr);gap:24px 36px;margin-top:20px}
+.dark{background:var(--navy);color:#fff}.dark h2,.dark h3{color:#fff}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 36px;margin-top:18px}
+.three h3{border-bottom:1px solid #58738a;padding-bottom:8px;margin-bottom:8px}
+.three ul{list-style:none;padding:0}.three li{padding:3px 0}
+.note{color:#d5dfe7;margin-top:18px;font-size:15px}
+.fold{margin-top:16px;border-bottom:1px solid var(--line)}
+.fold details{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;position:relative;padding:13px 36px 13px 0}
+summary::-webkit-details-marker{display:none}
+summary h3{margin:0}
+summary::after{content:"+";position:absolute;right:6px;top:8px;font-size:21px;color:var(--soft)}
+[open] summary::after{content:"\2212"}
+summary:focus-visible{outline:3px solid #2f75a8;outline-offset:2px}
+.fold ul{columns:2;column-gap:36px;padding:0 0 16px 1.1em}
+.fold li{break-inside:avoid;margin-bottom:3px}
+footer{padding:26px 0;font-size:14.5px;color:var(--soft)}
+@media(max-width:720px){
+  .wrap{padding:0 20px}header{padding:32px 0 28px}section{padding:32px 0}
+  h1{font-size:31px}.lead{font-size:17.5px}h2{font-size:21px}
+  .cards,.three,dl{grid-template-columns:minmax(0,1fr);gap:20px}.fold ul{columns:1}
+}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}article,li,dl div,summary{break-inside:avoid}h2,h3{break-after:avoid}summary::after{display:none}}
